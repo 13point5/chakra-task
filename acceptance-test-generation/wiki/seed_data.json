@@ -1,0 +1,353 @@
+{
+  "users": [
+    {
+      "_id": "user-1",
+      "name": "Alice Chen",
+      "email": "alice@company.com",
+      "createdAt": "2024-01-01T09:00:00.000Z",
+      "recentPageIds": ["page-1", "page-3", "page-4"]
+    },
+    {
+      "_id": "user-2",
+      "name": "Bob Martinez",
+      "email": "bob@company.com",
+      "createdAt": "2024-01-02T10:30:00.000Z"
+    },
+    {
+      "_id": "user-3",
+      "name": "Carol Williams",
+      "email": "carol@company.com",
+      "createdAt": "2024-01-03T14:15:00.000Z"
+    }
+  ],
+  "workspaces": [
+    {
+      "_id": "workspace-1",
+      "name": "Acme Corporation",
+      "icon": "\ud83c\udfe2",
+      "ownerId": "user-1",
+      "members": [
+        {
+          "userId": "user-1",
+          "email": "alice@company.com",
+          "role": "owner",
+          "joinedAt": "2024-01-01T09:00:00.000Z"
+        },
+        {
+          "userId": "user-2",
+          "email": "bob@company.com",
+          "role": "member",
+          "joinedAt": "2024-01-02T10:30:00.000Z"
+        },
+        {
+          "userId": "user-3",
+          "email": "carol@company.com",
+          "role": "member",
+          "joinedAt": "2024-01-03T14:15:00.000Z"
+        }
+      ],
+      "createdAt": "2024-01-01T09:00:00.000Z"
+    }
+  ],
+  "pages": [
+    {
+      "_id": "page-1",
+      "title": "Getting Started",
+      "icon": "\ud83d\ude80",
+      "createdAt": "2024-01-10T12:00:00.000Z",
+      "updatedAt": "2024-01-20T15:30:00.000Z",
+      "createdBy": "user-1",
+      "isFavorite": true,
+      "isArchived": false,
+      "content": [],
+      "sharingMetadata": {
+        "collaborators": [
+          {
+            "userId": "user-1",
+            "email": "alice@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          },
+          {
+            "userId": "user-2",
+            "email": "bob@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          }
+        ],
+        "isPublic": false
+      },
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-2",
+      "title": "Project Roadmap",
+      "icon": "\ud83d\uddfa\ufe0f",
+      "createdAt": "2024-01-11T09:00:00.000Z",
+      "updatedAt": "2024-01-25T11:00:00.000Z",
+      "createdBy": "user-1",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "sharingMetadata": {
+        "collaborators": [
+          {
+            "userId": "user-1",
+            "email": "alice@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          }
+        ],
+        "isPublic": false
+      },
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-3",
+      "title": "Meeting Notes",
+      "icon": "\ud83d\udcdd",
+      "createdAt": "2024-01-12T10:00:00.000Z",
+      "updatedAt": "2024-01-28T14:00:00.000Z",
+      "createdBy": "user-2",
+      "isFavorite": true,
+      "isArchived": false,
+      "content": [],
+      "sharingMetadata": {
+        "collaborators": [
+          {
+            "userId": "user-1",
+            "email": "alice@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          },
+          {
+            "userId": "user-2",
+            "email": "bob@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          },
+          {
+            "userId": "user-3",
+            "email": "carol@company.com",
+            "accessLevel": "comment",
+            "canShare": false
+          }
+        ],
+        "isPublic": false
+      },
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-3-1",
+      "title": "Sprint Planning - Jan 15",
+      "icon": "\ud83d\udcc5",
+      "parentId": "page-3",
+      "createdAt": "2024-01-15T09:00:00.000Z",
+      "updatedAt": "2024-01-15T17:00:00.000Z",
+      "createdBy": "user-2",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-3-2",
+      "title": "Team Retrospective",
+      "icon": "\ud83d\udd04",
+      "parentId": "page-3",
+      "createdAt": "2024-01-18T14:00:00.000Z",
+      "updatedAt": "2024-01-18T16:30:00.000Z",
+      "createdBy": "user-1",
+      "isFavorite": true,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-4",
+      "title": "Engineering Wiki",
+      "icon": "\ud83d\udcda",
+      "createdAt": "2024-01-13T11:00:00.000Z",
+      "updatedAt": "2024-01-26T09:00:00.000Z",
+      "createdBy": "user-1",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "sharingMetadata": {
+        "collaborators": [
+          {
+            "userId": "user-1",
+            "email": "alice@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          },
+          {
+            "userId": "user-2",
+            "email": "bob@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          },
+          {
+            "userId": "user-3",
+            "email": "carol@company.com",
+            "accessLevel": "view",
+            "canShare": false
+          }
+        ],
+        "isPublic": true
+      },
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-9",
+      "title": "Weekly Standup Template",
+      "icon": "\ud83d\udccb",
+      "createdAt": "2024-01-16T08:00:00.000Z",
+      "updatedAt": "2024-01-22T10:00:00.000Z",
+      "createdBy": "user-2",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-10",
+      "title": "Product Specs",
+      "icon": "\ud83d\udcc4",
+      "createdAt": "2024-01-17T13:00:00.000Z",
+      "updatedAt": "2024-01-24T16:00:00.000Z",
+      "createdBy": "user-3",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-14",
+      "title": "Research Notes",
+      "icon": "\ud83d\udd2c",
+      "createdAt": "2024-01-19T10:00:00.000Z",
+      "updatedAt": "2024-01-27T11:00:00.000Z",
+      "createdBy": "user-3",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    }
+  ],
+  "blocks": [
+    {
+      "_id": "block-1",
+      "pageId": "page-1",
+      "type": "heading1",
+      "content": "Welcome to Acme Corporation",
+      "properties": {},
+      "createdAt": "2024-01-10T12:00:00.000Z"
+    },
+    {
+      "_id": "block-2",
+      "pageId": "page-1",
+      "type": "paragraph",
+      "content": "This workspace is your team's central hub for collaboration. Use the sidebar to navigate between pages.",
+      "properties": {},
+      "createdAt": "2024-01-10T12:01:00.000Z"
+    },
+    {
+      "_id": "block-3",
+      "pageId": "page-1",
+      "type": "callout",
+      "content": "Tip: Star important pages to add them to your favorites for quick access.",
+      "properties": {"icon": "\ud83d\udca1"},
+      "createdAt": "2024-01-10T12:02:00.000Z"
+    },
+    {
+      "_id": "block-4",
+      "pageId": "page-1",
+      "type": "todo",
+      "content": "Read the Getting Started guide",
+      "properties": {"checked": false},
+      "createdAt": "2024-01-10T12:03:00.000Z"
+    },
+    {
+      "_id": "block-5",
+      "pageId": "page-1",
+      "type": "todo",
+      "content": "Set up your profile",
+      "properties": {"checked": true},
+      "createdAt": "2024-01-10T12:04:00.000Z"
+    },
+    {
+      "_id": "block-6",
+      "pageId": "page-3-1",
+      "type": "heading1",
+      "content": "Sprint Planning - January 15",
+      "properties": {},
+      "createdAt": "2024-01-15T09:00:00.000Z"
+    },
+    {
+      "_id": "block-7",
+      "pageId": "page-3-1",
+      "type": "paragraph",
+      "content": "Sprint goal: Complete the authentication module and begin API integration.",
+      "properties": {},
+      "createdAt": "2024-01-15T09:01:00.000Z"
+    },
+    {
+      "_id": "block-8",
+      "pageId": "page-3-1",
+      "type": "bulletedList",
+      "content": "Auth module - Alice",
+      "properties": {},
+      "createdAt": "2024-01-15T09:02:00.000Z"
+    },
+    {
+      "_id": "block-9",
+      "pageId": "page-3-1",
+      "type": "bulletedList",
+      "content": "API integration - Bob",
+      "properties": {},
+      "createdAt": "2024-01-15T09:03:00.000Z"
+    },
+    {
+      "_id": "block-10",
+      "pageId": "page-3-2",
+      "type": "heading1",
+      "content": "Team Retrospective",
+      "properties": {},
+      "createdAt": "2024-01-18T14:00:00.000Z"
+    },
+    {
+      "_id": "block-11",
+      "pageId": "page-3-2",
+      "type": "paragraph",
+      "content": "What went well this sprint and what can we improve for next time.",
+      "properties": {},
+      "createdAt": "2024-01-18T14:01:00.000Z"
+    },
+    {
+      "_id": "block-12",
+      "pageId": "page-3-2",
+      "type": "callout",
+      "content": "Remember: Be constructive and specific in your feedback.",
+      "properties": {"icon": "\ud83d\udcac"},
+      "createdAt": "2024-01-18T14:02:00.000Z"
+    },
+    {
+      "_id": "block-13",
+      "pageId": "page-3-2",
+      "type": "todo",
+      "content": "Schedule follow-up meeting",
+      "properties": {"checked": false},
+      "createdAt": "2024-01-18T14:03:00.000Z"
+    }
+  ]
+}

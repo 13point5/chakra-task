@@ -1,0 +1,132 @@
+{
+  "accounts": [
+    {
+      "_id": "account-1",
+      "email": "marketing@company.com",
+      "name": "Marketing Team",
+      "signature": "Best regards, Marketing",
+      "createdAt": "2024-01-01T09:00:00.000Z"
+    },
+    {
+      "_id": "account-2",
+      "email": "support@company.com",
+      "name": "Support Team",
+      "signature": "Best, Support",
+      "createdAt": "2024-01-01T09:00:00.000Z"
+    }
+  ],
+  "contacts": [
+    {
+      "_id": "contact-1",
+      "name": "Jane Smith",
+      "email": "jane@beta.com",
+      "group": "beta-testers",
+      "createdAt": "2024-01-05T09:00:00.000Z"
+    },
+    {
+      "_id": "contact-2",
+      "name": "Tom Lee",
+      "email": "tom@beta.com",
+      "group": "beta-testers",
+      "createdAt": "2024-01-05T09:00:00.000Z"
+    },
+    {
+      "_id": "contact-3",
+      "name": "Sara Park",
+      "email": "sara@beta.com",
+      "group": "beta-testers",
+      "createdAt": "2024-01-05T09:00:00.000Z"
+    },
+    {
+      "_id": "contact-4",
+      "name": "Alex Rivera",
+      "email": "alex@investors.com",
+      "group": "investors",
+      "createdAt": "2024-01-05T09:00:00.000Z"
+    },
+    {
+      "_id": "contact-5",
+      "name": "Morgan Chen",
+      "email": "morgan@investors.com",
+      "group": "investors",
+      "createdAt": "2024-01-05T09:00:00.000Z"
+    }
+  ],
+  "emails": [
+    {
+      "_id": "email-1",
+      "subject": "Weekly Update - Jan 15",
+      "body": "Here is the weekly update...",
+      "from": "support@company.com",
+      "to": ["jane@beta.com"],
+      "cc": [],
+      "templateId": "template-1",
+      "labelIds": ["label-2"],
+      "status": "draft",
+      "sentAt": null,
+      "createdAt": "2024-01-15T09:00:00.000Z"
+    },
+    {
+      "_id": "email-2",
+      "subject": "Welcome to the Team",
+      "body": "Welcome aboard! We're excited...",
+      "from": "marketing@company.com",
+      "to": ["sara@beta.com"],
+      "cc": [],
+      "templateId": null,
+      "labelIds": ["label-3"],
+      "status": "sent",
+      "sentAt": "2024-01-10T09:00:00.000Z",
+      "createdAt": "2024-01-10T08:00:00.000Z"
+    },
+    {
+      "_id": "email-3",
+      "subject": "Exciting News: Our Product is Launching!",
+      "body": "We are thrilled to announce the launch of our new product. This marks a significant milestone in our journey.",
+      "from": "marketing@company.com",
+      "to": ["jane@beta.com", "tom@beta.com", "sara@beta.com"],
+      "cc": ["alex@investors.com", "morgan@investors.com"],
+      "templateId": "template-2",
+      "labelIds": ["label-1"],
+      "status": "draft",
+      "sentAt": null,
+      "createdAt": "2024-02-01T14:00:00.000Z"
+    }
+  ],
+  "templates": [
+    {
+      "_id": "template-1",
+      "name": "Weekly Update",
+      "subjectTemplate": "Weekly Update - {date}",
+      "bodyTemplate": "Here is the weekly update for {date}...",
+      "createdAt": "2024-01-01T09:00:00.000Z"
+    },
+    {
+      "_id": "template-2",
+      "name": "Product Launch Announcement",
+      "subjectTemplate": "Announcing: {product_name}",
+      "bodyTemplate": "We are thrilled to announce the launch of {product_name}. This marks a significant milestone...",
+      "createdAt": "2024-01-01T09:00:00.000Z"
+    }
+  ],
+  "labels": [
+    {
+      "_id": "label-1",
+      "name": "important",
+      "color": "#e74c3c",
+      "createdAt": "2024-01-01T09:00:00.000Z"
+    },
+    {
+      "_id": "label-2",
+      "name": "newsletter",
+      "color": "#3498db",
+      "createdAt": "2024-01-01T09:00:00.000Z"
+    },
+    {
+      "_id": "label-3",
+      "name": "internal",
+      "color": "#95a5a6",
+      "createdAt": "2024-01-01T09:00:00.000Z"
+    }
+  ]
+}

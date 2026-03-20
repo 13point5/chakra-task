@@ -1,0 +1,147 @@
+{
+  "members": [
+    {
+      "_id": "member-1",
+      "name": "Alice Chen",
+      "email": "alice@company.com",
+      "role": "admin"
+    },
+    {
+      "_id": "member-2",
+      "name": "Bob Martinez",
+      "email": "bob@company.com",
+      "role": "member"
+    }
+  ],
+  "sprints": [
+    {
+      "_id": "sprint-1",
+      "name": "Q1 Sprint",
+      "startDate": "2024-01-15T00:00:00.000Z",
+      "endDate": "2024-01-29T00:00:00.000Z",
+      "status": "active",
+      "goal": "Complete core features and stabilize the platform"
+    }
+  ],
+  "projects": [
+    {
+      "_id": "project-1",
+      "title": "Product Roadmap",
+      "icon": "\ud83d\uddfa\ufe0f",
+      "sprintId": "sprint-1",
+      "priority": "high",
+      "status": "active",
+      "tags": ["planning", "strategy"],
+      "ownerId": "member-1",
+      "createdAt": "2024-01-15T09:00:00.000Z"
+    },
+    {
+      "_id": "project-2",
+      "title": "Team Onboarding",
+      "icon": "\ud83d\udc4b",
+      "sprintId": "sprint-1",
+      "priority": "medium",
+      "status": "active",
+      "tags": ["hr", "onboarding"],
+      "ownerId": "member-1",
+      "createdAt": "2024-01-15T10:00:00.000Z"
+    },
+    {
+      "_id": "project-3",
+      "title": "Sprint Planning",
+      "icon": "\ud83c\udfaf",
+      "sprintId": "sprint-1",
+      "priority": "critical",
+      "status": "active",
+      "tags": ["planning"],
+      "ownerId": "member-1",
+      "createdAt": "2024-02-01T09:00:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "_id": "task-1",
+      "projectId": "project-1",
+      "title": "Define Q1 Milestones",
+      "description": "Identify the key milestones for Q1 and map them to deliverables.",
+      "status": "done",
+      "priority": "high",
+      "assigneeId": "member-1",
+      "dueDate": "2024-01-20T00:00:00.000Z",
+      "labels": ["planning"],
+      "createdAt": "2024-01-15T09:30:00.000Z"
+    },
+    {
+      "_id": "task-2",
+      "projectId": "project-1",
+      "title": "Prioritize Feature Requests",
+      "description": "Review and rank incoming feature requests by business impact.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assigneeId": "member-2",
+      "dueDate": "2024-01-22T00:00:00.000Z",
+      "labels": ["planning"],
+      "createdAt": "2024-01-15T09:45:00.000Z"
+    },
+    {
+      "_id": "task-3",
+      "projectId": "project-2",
+      "title": "Create Welcome Guide",
+      "description": "Write a welcome guide for new team members covering tools and processes.",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": "member-1",
+      "dueDate": "2024-01-25T00:00:00.000Z",
+      "labels": ["documentation"],
+      "createdAt": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "_id": "task-4",
+      "projectId": "project-2",
+      "title": "Set Up Access Permissions",
+      "description": "Configure repository and tool access for new hires.",
+      "status": "todo",
+      "priority": "low",
+      "assigneeId": "member-2",
+      "dueDate": "2024-01-26T00:00:00.000Z",
+      "labels": ["setup"],
+      "createdAt": "2024-01-15T10:45:00.000Z"
+    },
+    {
+      "_id": "task-5",
+      "projectId": "project-3",
+      "title": "Define Sprint Goals",
+      "description": "Outline the primary objectives and key results for this sprint cycle.",
+      "status": "todo",
+      "priority": "high",
+      "assigneeId": null,
+      "dueDate": null,
+      "labels": [],
+      "createdAt": "2024-02-01T09:10:00.000Z"
+    },
+    {
+      "_id": "task-6",
+      "projectId": "project-3",
+      "title": "Review Backlog",
+      "description": "Go through the product backlog and identify items ready for sprint inclusion.",
+      "status": "todo",
+      "priority": "medium",
+      "assigneeId": null,
+      "dueDate": null,
+      "labels": [],
+      "createdAt": "2024-02-01T09:20:00.000Z"
+    },
+    {
+      "_id": "task-7",
+      "projectId": "project-3",
+      "title": "Assign Story Points",
+      "description": "Estimate effort for each selected backlog item using story points.",
+      "status": "todo",
+      "priority": "low",
+      "assigneeId": null,
+      "dueDate": null,
+      "labels": [],
+      "createdAt": "2024-02-01T09:30:00.000Z"
+    }
+  ]
+}

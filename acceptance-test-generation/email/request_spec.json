@@ -1,0 +1,4 @@
+{
+  "request_description": "Create an email using the 'Product Launch Announcement' template. Send it to all contacts in the 'beta-testers' group. Set the subject to 'Exciting News: Our Product is Launching!'. Add all contacts in the 'investors' group to CC. Apply the 'important' label. Send from the 'marketing@company.com' account.",
+  "success_criteria": "An email exists using the Product Launch Announcement template, sent to all beta-tester contacts, with investor contacts in CC, correct subject line, 'important' label applied, from marketing@company.com account, and in 'sent' status with a sentAt timestamp."
+}

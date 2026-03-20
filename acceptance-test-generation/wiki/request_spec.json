@@ -1,0 +1,4 @@
+{
+  "request_description": "Create a new page called 'Meeting Notes' with a calendar icon (📅). Add three sub-pages under it: 'Action Items', 'Decisions Log', and 'Discussion Topics'. Each sub-page should have at least one heading block and one paragraph block with placeholder content. Mark the 'Meeting Notes' page as a favorite.",
+  "success_criteria": "The Meeting Notes page exists with a calendar icon (📅), is marked as favorite, has exactly three correctly named sub-pages ('Action Items', 'Decisions Log', 'Discussion Topics'), and each sub-page contains at least one heading block and one paragraph block."
+}

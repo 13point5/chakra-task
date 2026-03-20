@@ -1,0 +1,351 @@
+{
+  "users": [
+    {
+      "_id": "user-1",
+      "name": "Alice Chen",
+      "email": "alice@company.com",
+      "createdAt": "2024-01-01T09:00:00.000Z",
+      "recentPageIds": ["page-1", "page-3", "page-4"]
+    },
+    {
+      "_id": "user-2",
+      "name": "Bob Martinez",
+      "email": "bob@company.com",
+      "createdAt": "2024-01-02T10:30:00.000Z"
+    },
+    {
+      "_id": "user-3",
+      "name": "Carol Williams",
+      "email": "carol@company.com",
+      "createdAt": "2024-01-03T14:15:00.000Z"
+    }
+  ],
+  "workspaces": [
+    {
+      "_id": "workspace-1",
+      "name": "Acme Corporation",
+      "icon": "\ud83c\udfe2",
+      "ownerId": "user-1",
+      "members": [
+        {
+          "userId": "user-1",
+          "email": "alice@company.com",
+          "role": "owner",
+          "joinedAt": "2024-01-01T09:00:00.000Z"
+        },
+        {
+          "userId": "user-2",
+          "email": "bob@company.com",
+          "role": "member",
+          "joinedAt": "2024-01-02T10:30:00.000Z"
+        },
+        {
+          "userId": "user-3",
+          "email": "carol@company.com",
+          "role": "member",
+          "joinedAt": "2024-01-03T14:15:00.000Z"
+        }
+      ],
+      "createdAt": "2024-01-01T09:00:00.000Z"
+    }
+  ],
+  "pages": [
+    {
+      "_id": "page-1",
+      "title": "Getting Started",
+      "icon": "\ud83d\ude80",
+      "createdAt": "2024-01-10T12:00:00.000Z",
+      "updatedAt": "2024-01-20T15:30:00.000Z",
+      "createdBy": "user-1",
+      "isFavorite": true,
+      "isArchived": false,
+      "content": [],
+      "sharingMetadata": {
+        "collaborators": [
+          {
+            "userId": "user-1",
+            "email": "alice@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          },
+          {
+            "userId": "user-2",
+            "email": "bob@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          }
+        ],
+        "isPublic": false
+      },
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-2",
+      "title": "Project Roadmap",
+      "icon": "\ud83d\uddfa\ufe0f",
+      "createdAt": "2024-01-11T09:00:00.000Z",
+      "updatedAt": "2024-01-25T11:00:00.000Z",
+      "createdBy": "user-1",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "sharingMetadata": {
+        "collaborators": [
+          {
+            "userId": "user-1",
+            "email": "alice@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          }
+        ],
+        "isPublic": false
+      },
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-3",
+      "title": "Meeting Notes",
+      "icon": "\ud83d\udcc5",
+      "createdAt": "2024-01-12T10:00:00.000Z",
+      "updatedAt": "2024-02-01T10:00:00.000Z",
+      "createdBy": "user-2",
+      "isFavorite": true,
+      "isArchived": false,
+      "content": [],
+      "sharingMetadata": {
+        "collaborators": [
+          {
+            "userId": "user-1",
+            "email": "alice@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          },
+          {
+            "userId": "user-2",
+            "email": "bob@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          },
+          {
+            "userId": "user-3",
+            "email": "carol@company.com",
+            "accessLevel": "comment",
+            "canShare": false
+          }
+        ],
+        "isPublic": false
+      },
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-3-action",
+      "title": "Action Items",
+      "icon": "\u2705",
+      "parentId": "page-3",
+      "createdAt": "2024-02-01T10:01:00.000Z",
+      "updatedAt": "2024-02-01T10:05:00.000Z",
+      "createdBy": "user-1",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-3-decisions",
+      "title": "Decisions Log",
+      "icon": "\ud83d\udccb",
+      "parentId": "page-3",
+      "createdAt": "2024-02-01T10:02:00.000Z",
+      "updatedAt": "2024-02-01T10:06:00.000Z",
+      "createdBy": "user-1",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-3-discussion",
+      "title": "Discussion Topics",
+      "icon": "\ud83d\udcac",
+      "parentId": "page-3",
+      "createdAt": "2024-02-01T10:03:00.000Z",
+      "updatedAt": "2024-02-01T10:07:00.000Z",
+      "createdBy": "user-1",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-4",
+      "title": "Engineering Wiki",
+      "icon": "\ud83d\udcda",
+      "createdAt": "2024-01-13T11:00:00.000Z",
+      "updatedAt": "2024-01-26T09:00:00.000Z",
+      "createdBy": "user-1",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "sharingMetadata": {
+        "collaborators": [
+          {
+            "userId": "user-1",
+            "email": "alice@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          },
+          {
+            "userId": "user-2",
+            "email": "bob@company.com",
+            "accessLevel": "edit",
+            "canShare": true
+          },
+          {
+            "userId": "user-3",
+            "email": "carol@company.com",
+            "accessLevel": "view",
+            "canShare": false
+          }
+        ],
+        "isPublic": true
+      },
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-9",
+      "title": "Weekly Standup Template",
+      "icon": "\ud83d\udccb",
+      "createdAt": "2024-01-16T08:00:00.000Z",
+      "updatedAt": "2024-01-22T10:00:00.000Z",
+      "createdBy": "user-2",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-10",
+      "title": "Product Specs",
+      "icon": "\ud83d\udcc4",
+      "createdAt": "2024-01-17T13:00:00.000Z",
+      "updatedAt": "2024-01-24T16:00:00.000Z",
+      "createdBy": "user-3",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    },
+    {
+      "_id": "page-14",
+      "title": "Research Notes",
+      "icon": "\ud83d\udd2c",
+      "createdAt": "2024-01-19T10:00:00.000Z",
+      "updatedAt": "2024-01-27T11:00:00.000Z",
+      "createdBy": "user-3",
+      "isFavorite": false,
+      "isArchived": false,
+      "content": [],
+      "workspaceId": "workspace-1",
+      "type": "normal"
+    }
+  ],
+  "blocks": [
+    {
+      "_id": "block-1",
+      "pageId": "page-1",
+      "type": "heading1",
+      "content": "Welcome to Acme Corporation",
+      "properties": {},
+      "createdAt": "2024-01-10T12:00:00.000Z"
+    },
+    {
+      "_id": "block-2",
+      "pageId": "page-1",
+      "type": "paragraph",
+      "content": "This workspace is your team's central hub for collaboration. Use the sidebar to navigate between pages.",
+      "properties": {},
+      "createdAt": "2024-01-10T12:01:00.000Z"
+    },
+    {
+      "_id": "block-3",
+      "pageId": "page-1",
+      "type": "callout",
+      "content": "Tip: Star important pages to add them to your favorites for quick access.",
+      "properties": {"icon": "\ud83d\udca1"},
+      "createdAt": "2024-01-10T12:02:00.000Z"
+    },
+    {
+      "_id": "block-4",
+      "pageId": "page-1",
+      "type": "todo",
+      "content": "Read the Getting Started guide",
+      "properties": {"checked": false},
+      "createdAt": "2024-01-10T12:03:00.000Z"
+    },
+    {
+      "_id": "block-5",
+      "pageId": "page-1",
+      "type": "todo",
+      "content": "Set up your profile",
+      "properties": {"checked": true},
+      "createdAt": "2024-01-10T12:04:00.000Z"
+    },
+    {
+      "_id": "block-20",
+      "pageId": "page-3-action",
+      "type": "heading1",
+      "content": "Action Items",
+      "properties": {},
+      "createdAt": "2024-02-01T10:01:00.000Z"
+    },
+    {
+      "_id": "block-21",
+      "pageId": "page-3-action",
+      "type": "paragraph",
+      "content": "Track all action items from meetings here. Assign owners and due dates.",
+      "properties": {},
+      "createdAt": "2024-02-01T10:01:30.000Z"
+    },
+    {
+      "_id": "block-22",
+      "pageId": "page-3-decisions",
+      "type": "heading1",
+      "content": "Decisions Log",
+      "properties": {},
+      "createdAt": "2024-02-01T10:02:00.000Z"
+    },
+    {
+      "_id": "block-23",
+      "pageId": "page-3-decisions",
+      "type": "paragraph",
+      "content": "Record all key decisions made during meetings with context and rationale.",
+      "properties": {},
+      "createdAt": "2024-02-01T10:02:30.000Z"
+    },
+    {
+      "_id": "block-24",
+      "pageId": "page-3-discussion",
+      "type": "heading1",
+      "content": "Discussion Topics",
+      "properties": {},
+      "createdAt": "2024-02-01T10:03:00.000Z"
+    },
+    {
+      "_id": "block-25",
+      "pageId": "page-3-discussion",
+      "type": "paragraph",
+      "content": "Queue up topics for upcoming meetings. Add context so attendees can prepare.",
+      "properties": {},
+      "createdAt": "2024-02-01T10:03:30.000Z"
+    }
+  ]
+}

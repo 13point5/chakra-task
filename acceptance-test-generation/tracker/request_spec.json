@@ -1,0 +1,4 @@
+{
+  "request_description": "Create a new project called 'Sprint Planning' with a target icon (\ud83c\udfaf) and priority 'critical' in the current active sprint. Add three tasks: 'Define Sprint Goals' (status: todo, priority: high), 'Review Backlog' (status: todo, priority: medium), and 'Assign Story Points' (status: todo, priority: low). Each task must have a description with placeholder content.",
+  "success_criteria": "The Sprint Planning project exists with target icon (\ud83c\udfaf), priority 'critical', is in the active sprint, and contains tasks named 'Define Sprint Goals', 'Review Backlog', and 'Assign Story Points' with correct statuses, priorities, and non-empty descriptions."
+}
